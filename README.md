@@ -1,6 +1,6 @@
 # badusb-is-harmless
 
-do you hate society? this one is for you my brother...
+most badusb scripts you see online are just harmless or not working completly? these ones are for you
 
 # THE EPIC SCRIPTS
 
